@@ -17,6 +17,7 @@ const Login = () => {
     data.password === "123456"
   ) {
     toast.success("Login Successful");
+    localStorage.setItem("isLogin", "true");
 
     navigate("/home");
   } else {
