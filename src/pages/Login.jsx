@@ -14,7 +14,7 @@ const Login = () => {
  const onSubmit = (data) => {
   if (
     data.email === "admin@gmail.com" &&
-    data.password === "123456"
+    data.password === "778899"
   ) {
     toast.success("Login Successful");
     localStorage.setItem("isLogin", "true");
